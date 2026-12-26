@@ -8,6 +8,9 @@ updates:
       # TypeScript 7 has no JavaScript API, which this tool is built on.
       - dependency-name: typescript
         versions: [">=7"]
+      # These should describe the oldest Node version we support, not the newest.
+      - dependency-name: "@types/node"
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: github-actions
     directory: /
     schedule:
