@@ -1,0 +1,32 @@
+{
+  "name": "what-breaks",
+  "version": "0.1.0",
+  "description": "See which lines of your code break before you upgrade an npm package.",
+  "keywords": ["upgrade", "dependencies", "breaking-changes", "semver", "npm", "typescript", "outdated", "cli"],
+  "license": "MIT",
+  "author": "ardakocadoru",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ardakocadoru/what-breaks.git"
+  },
+  "type": "module",
+  "bin": {
+    "what-breaks": "bin/what-breaks.js"
+  },
+  "files": ["bin", "src"],
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "test": "node --test",
+    "types": "tsc -p ."
+  },
+  "dependencies": {
+    "semver": "7.8.6",
+    "typescript": "6.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "22.10.2",
+    "@types/semver": "7.8.0"
+  }
+}
